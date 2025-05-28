@@ -1,0 +1,13 @@
+### flex
+```
+flex flex-col
+```
+<img width="834" alt="スクリーンショット 2025-05-28 23 46 57" src="https://github.com/user-attachments/assets/cc2fc150-4701-4c11-94f4-31ed7d83e22c" />
+
+
+### justify-center items-center***
+```
+justify-center items-center
+```
+<img width="1012" alt="スクリーンショット 2025-05-28 16 14 25" src="https://github.com/user-attachments/assets/81ec44c6-4589-448a-afb8-066538de240e" />
+
