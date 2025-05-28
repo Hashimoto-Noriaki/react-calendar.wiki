@@ -4,8 +4,7 @@ flex flex-col
 ```
 <img width="834" alt="スクリーンショット 2025-05-28 23 46 57" src="https://github.com/user-attachments/assets/cc2fc150-4701-4c11-94f4-31ed7d83e22c" />
 
-
-### justify-center items-center***
+### justify-center items-center
 ```
 justify-center items-center
 ```
@@ -16,3 +15,7 @@ justify-center items-center
 
 ### gap
 <img width="815" alt="スクリーンショット 2025-05-29 0 46 43" src="https://github.com/user-attachments/assets/87eae1e0-a9c7-484e-ace7-496345bc70a7" />
+
+### container mx-auto
+<img width="895" alt="スクリーンショット 2025-05-29 0 55 13" src="https://github.com/user-attachments/assets/4c5c81e8-fdc1-4228-b82b-433b61121b77" />
+
