@@ -14,3 +14,5 @@ justify-center items-center
 ### h-screen
 <img width="820" alt="スクリーンショット 2025-05-28 23 57 29" src="https://github.com/user-attachments/assets/54f694fc-59c3-4898-b55b-cb6f60e1608a" />
 
+### gap
+<img width="815" alt="スクリーンショット 2025-05-29 0 46 43" src="https://github.com/user-attachments/assets/87eae1e0-a9c7-484e-ace7-496345bc70a7" />
