@@ -19,3 +19,8 @@ justify-center items-center
 ### container mx-auto
 <img width="895" alt="スクリーンショット 2025-05-29 0 55 13" src="https://github.com/user-attachments/assets/4c5c81e8-fdc1-4228-b82b-433b61121b77" />
 
+### position: relativeとして、その要素をposition: fixed
+
+<img width="921" alt="スクリーンショット 2025-05-29 1 05 53" src="https://github.com/user-attachments/assets/1411ff82-b07d-4fed-a980-8b43a50f9912" />
+
+
