@@ -6,6 +6,7 @@ export type LoginUserContextType = {
 }
 
 //初期値は undefined（使うときに「Provider で囲まれていない」ミスを検出できる）createContextはグローバルに使える値を定義
+//React の Context（共有データの仕組み）を定義して初期化している処理
 export const LoginUserContext = createContext<LoginUserContextType | undefined>(undefined);
 
 // LoginUserProvider 実際の状態（ユーザー情報）を管理し、アプリ全体に配布 
