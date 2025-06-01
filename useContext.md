@@ -5,7 +5,7 @@ export type LoginUserContextType = {
     setLoginUser: (user: LoginUserType) => void;//setLoginUser: その情報を更新するための関数
 }
 
-//初期値は undefined（使うときに「Provider で囲まれていない」ミスを検出できる）
+//初期値は undefined（使うときに「Provider で囲まれていない」ミスを検出できる）createContextはグローバルに使える値を定義
 export const LoginUserContext = createContext<LoginUserContextType | undefined>(undefined);
 ```
 
