@@ -29,10 +29,20 @@ export const LoginUserProvider = ({ children }: { children: ReactNode }) => {
 
 <img width="965" alt="スクリーンショット 2025-06-01 22 36 28" src="https://github.com/user-attachments/assets/ed95f414-4635-432d-9786-280b208384c0" />
 
+### return
+***Reactの Context API を使って、loginUser と setLoginUser をアプリ全体に共有（提供）している処理***です。
+```tsx
+return (
+  <LoginUserContext.Provider value={{ loginUser, setLoginUser }}>
+    {children}
+  </LoginUserContext.Provider>
+);
+```
+<img width="846" alt="スクリーンショット 2025-06-01 22 55 00" src="https://github.com/user-attachments/assets/21e4dd8f-bf8d-4d9c-8bc4-a23cac212d3b" />
 
+<img width="926" alt="スクリーンショット 2025-06-01 22 55 59" src="https://github.com/user-attachments/assets/e768b1f4-798d-4444-a0e1-b0653a7f507f" />
 
-
-
+<img width="884" alt="スクリーンショット 2025-06-01 23 01 20" src="https://github.com/user-attachments/assets/edb0bbf0-95ba-4c52-9f51-e206343aa437" />
 
 
 
