@@ -17,6 +17,10 @@ export const LoginUserProvider = ({ children }: { children: ReactNode }) => {
         name:"",
     });
 }
+
+<LoginUserContext.Provider value={ loginUser,setLoginUser}>
+            {children}
+        </LoginUserContext.Provider>
 ```
 
 <img width="958" alt="スクリーンショット 2025-06-01 22 13 59" src="https://github.com/user-attachments/assets/eb40767a-b6eb-40ac-ab6c-897b56c14658" />
