@@ -1,3 +1,7 @@
 ### w-full
 
 <img width="601" alt="スクリーンショット 2025-05-31 19 50 37" src="https://github.com/user-attachments/assets/2e69f4b9-783a-4f9b-8c91-5f463c396567" />
+
+### inline-block
+
+<img width="647" alt="スクリーンショット 2025-06-08 19 28 02" src="https://github.com/user-attachments/assets/ed95f804-3d00-437f-882a-cb4aa119f73a" />
