@@ -5,3 +5,5 @@
 ### inline-block
 
 <img width="647" alt="スクリーンショット 2025-06-08 19 28 02" src="https://github.com/user-attachments/assets/ed95f804-3d00-437f-882a-cb4aa119f73a" />
+
+<img width="918" alt="スクリーンショット 2025-06-10 13 14 10" src="https://github.com/user-attachments/assets/31358e45-2df9-4ced-85c6-da71401a5c9b" />
